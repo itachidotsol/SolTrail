@@ -6,7 +6,7 @@ import { DatabaseSync } from "node:sqlite";
 const ROOT_DATA_DIR = path.join(process.cwd(), "data");
 const RAW_DIR = path.join(ROOT_DATA_DIR, "raw");
 const REPORTS_DIR = path.join(ROOT_DATA_DIR, "reports");
-const DB_PATH = path.join(ROOT_DATA_DIR, "flowproof.db");
+const DB_PATH = path.join(ROOT_DATA_DIR, "soltrail.db");
 
 let dbInstance: DatabaseSync | null = null;
 

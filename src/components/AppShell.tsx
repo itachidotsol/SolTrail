@@ -19,7 +19,7 @@ import {
   X,
   CornerDownLeft,
 } from "lucide-react";
-import { FlowProofLogo } from "@/components/FlowProofLogo";
+import { SolTrailLogo } from "@/components/SolTrailLogo";
 import type { InvestigationRecord } from "@/lib/types";
 
 const NAV_ITEMS = [
@@ -97,9 +97,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {/* Brand Header */}
         <div className="flex h-12 items-center justify-between border-b border-[#1E222B] px-4">
           <Link href="/" className="flex items-center gap-2.5">
-            <FlowProofLogo size={22} />
+            <SolTrailLogo size={24} />
             <span className="text-[13px] font-semibold tracking-tight text-[#F4F5F7]">
-              FlowProof
+              SolTrail
             </span>
           </Link>
           <span className="font-mono-code text-[10px] text-[#6B7280]">SOL</span>
@@ -185,7 +185,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <div className="min-w-0 flex-1">
               <p className="text-[11px] font-medium text-[#F4F5F7]">Local SQLite</p>
               <p className="truncate font-mono-code text-[10px] text-[#6B7280]">
-                ./data/flowproof.db
+                ./data/soltrail.db
               </p>
             </div>
           </Link>

@@ -1,8 +1,8 @@
 {
-  "name": "flowproof",
+  "name": "soltrail",
   "version": "1.0.0",
   "private": true,
-  "description": "Local-first Solana wallet investigation and transaction evidence platform",
+  "description": "SolTrail — Trailing Solana. Mapping every hop. Proving every claim.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

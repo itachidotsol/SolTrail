@@ -11,7 +11,7 @@ import {
 import { shortenAddress } from "../blockchain/solana-utils";
 import type { AiGroundedResponse } from "../types";
 
-const SYSTEM_PROMPT = `You are the FlowProof Evidence-Grounded Investigation Assistant.
+const SYSTEM_PROMPT = `You are the SolTrail Evidence-Grounded Investigation Assistant.
 You MUST obey these 7 non-negotiable rules:
 1. Use ONLY information explicitly provided in the Investigation Context below.
 2. Every factual transaction claim MUST reference an exact transaction signature from the context in square brackets, e.g. [5sampleTx...].
@@ -211,7 +211,7 @@ export async function generateGroundedExplanation(
   }
   if (!llmKey) {
     limitations.push(
-      "Generated using FlowProof's local deterministic evidence summarizer (no LLM API key configured in Settings)."
+      "Generated using SolTrail's local deterministic evidence summarizer (no LLM API key configured in Settings)."
     );
   }
 

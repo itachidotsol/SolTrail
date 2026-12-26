@@ -227,7 +227,7 @@ export function renderPrintableReportHtml(report: ReportRecord): string {
 </head>
 <body>
   <header>
-    <div class="brand">FLOWPROOF · ${esc(report.templateType)}</div>
+    <div class="brand">SOLTRAIL · ${esc(report.templateType)}</div>
     <h1>${esc(report.title)}</h1>
     <div class="meta-grid">
       <div class="meta-item"><span>Report ID</span><strong class="mono">${esc(report.reportCode)}</strong></div>
@@ -240,7 +240,7 @@ export function renderPrintableReportHtml(report: ReportRecord): string {
   </header>
   ${sectionBlocks}
   <footer>
-    Generated locally by FlowProof (${esc(report.reportCode)}). This report reflects retrieved public Solana blockchain records up to the stated data cutoff time and does not claim independent certification or immutability.
+    Generated locally by SolTrail (${esc(report.reportCode)}). This report reflects retrieved public Solana blockchain records up to the stated data cutoff time and does not claim independent certification or immutability.
   </footer>
 </body>
 </html>`;

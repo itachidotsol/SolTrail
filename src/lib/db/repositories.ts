@@ -644,7 +644,7 @@ export function createReportRecord(input: {
   const db = getDb();
   const id = newId();
   const now = new Date().toISOString();
-  const reportCode = `FP-${new Date().getFullYear()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
+  const reportCode = `ST-${new Date().getFullYear()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
   const shareToken = newId().replace(/-/g, "").slice(0, 16);
 
   db.prepare(

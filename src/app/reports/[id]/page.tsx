@@ -14,7 +14,7 @@ import {
   Lock,
   Unlock,
 } from "lucide-react";
-import { FlowProofLogo } from "@/components/FlowProofLogo";
+import { SolTrailLogo } from "@/components/SolTrailLogo";
 import type {
   InvestigationRecord,
   RelationshipRecord,
@@ -332,14 +332,14 @@ export default function ReportStudioPage() {
             <div className="flex items-start justify-between border-b-2 border-neutral-900 pb-5">
               <div>
                 <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-neutral-500">
-                  FLOWPROOF · {templateType}
+                  SOLTRAIL · {templateType}
                 </p>
                 <h2 className="mt-1.5 text-2xl font-bold tracking-tight text-neutral-900">
                   {title}
                 </h2>
               </div>
               <div className="rounded-[4px] bg-[#08090B] p-2">
-                <FlowProofLogo size={26} />
+                <SolTrailLogo size={26} />
               </div>
             </div>
 
@@ -456,7 +456,7 @@ export default function ReportStudioPage() {
             </div>
 
             <div className="mt-8 border-t border-neutral-200 pt-3 text-[10px] text-neutral-500">
-              Generated locally by FlowProof ({report.reportCode}). Summarizes retrieved public
+              Generated locally by SolTrail ({report.reportCode}). Summarizes retrieved public
               Solana records up to the stated cutoff; does not claim immutability or independent
               certification.
             </div>

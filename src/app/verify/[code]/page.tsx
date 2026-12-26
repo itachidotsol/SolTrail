@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { ShieldAlert, ExternalLink, AlertTriangle } from "lucide-react";
-import { FlowProofLogo } from "@/components/FlowProofLogo";
+import { SolTrailLogo } from "@/components/SolTrailLogo";
 import { CopyButton, VerificationBadge } from "@/components/Badges";
 import type {
   InvestigationRecord,
@@ -45,7 +45,7 @@ export default function ReportVerificationPage() {
   if (loading) {
     return (
       <div className="flex min-h-screen items-center justify-center text-xs text-[#6B7280]">
-        Checking FlowProof report record...
+        Checking SolTrail report record...
       </div>
     );
   }
@@ -56,14 +56,14 @@ export default function ReportVerificationPage() {
         <ShieldAlert className="mx-auto h-8 w-8 text-[#E5484D]" />
         <h1 className="mt-4 text-lg font-semibold text-[#F4F5F7]">Report Not Found</h1>
         <p className="mt-2 text-xs text-[#6B7280]">
-          No local FlowProof report matches identifier{" "}
+          No local SolTrail report matches identifier{" "}
           <span className="font-mono-code text-[#D1D5DB]">{code}</span>.
         </p>
         <Link
           href="/"
           className="mt-6 inline-block rounded-[4px] bg-[#14C58E] px-4 py-2 text-xs font-semibold text-[#061811]"
         >
-          Return to FlowProof
+          Return to SolTrail
         </Link>
       </div>
     );
@@ -91,7 +91,7 @@ export default function ReportVerificationPage() {
     <div className="mx-auto max-w-4xl space-y-6 px-6 py-12">
       <div className="flex items-center justify-between border-b border-[#1E222B] pb-5">
         <div className="flex items-center gap-3">
-          <FlowProofLogo size={28} />
+          <SolTrailLogo size={28} />
           <div>
             <p className="font-mono-code text-[11px] text-[#14C58E]">
               READ-ONLY REPORT VERIFICATION
@@ -125,7 +125,7 @@ export default function ReportVerificationPage() {
         <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-[#D99B26]" />
         <p>
           This page displays report metadata and underlying Solana transaction signatures recorded
-          at generation time. FlowProof does not claim immutability or independent certification;
+          at generation time. SolTrail does not claim immutability or independent certification;
           verify each signature directly on-chain below.
         </p>
       </div>

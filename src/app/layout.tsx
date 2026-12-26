@@ -16,9 +16,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FlowProof — Solana Wallet Investigation & Transaction Evidence",
+  title: "SolTrail — Trailing Solana. Mapping every hop. Proving every claim.",
   description:
-    "Local-first, evidence-backed Solana wallet investigation workspace. Every transaction tells a story. Every claim has evidence.",
+    "Local-first Solana wallet investigation and transaction evidence workstation. Trailing Solana. Mapping every hop. Proving every claim.",
 };
 
 export default function RootLayout({

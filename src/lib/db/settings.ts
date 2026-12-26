@@ -7,7 +7,7 @@ const SETTINGS_FILE = path.join(process.cwd(), "data", "settings.json");
 
 export const DEFAULT_SETTINGS: LocalSettings = {
   analystName: "Lead Investigator",
-  organization: "FlowProof Local Workspace",
+  organization: "SolTrail Local Workspace",
   heliusApiKey: "",
   solanaRpcUrl: "https://api.mainnet-beta.solana.com",
   llmApiKey: "",

@@ -1,15 +1,15 @@
-# FlowProof
+# SolTrail
 
-**Every transaction tells a story. Every claim has evidence.**
+**Trailing Solana. Mapping every hop. Proving every claim.**
 
-FlowProof is an open-source, **local-first** Solana wallet investigation and transaction evidence platform. Investigate wallet-to-wallet flows, verify transactions directly against Solana RPC, inspect wallet profiles, and generate printable investigative reports — with all data stored locally on your machine and your own API keys configured in Settings.
+SolTrail is an open-source, **local-first** Solana wallet investigation and transaction evidence workstation. Trace multi-hop SOL and SPL flows, verify transactions directly against Solana RPC, inspect wallet profiles, and generate printable investigative reports — with all data stored locally on your machine and your own API keys configured in Settings.
 
 ---
 
 ## Core Principles
 
 - **Evidence-First:** Every transfer, graph edge, and analytical claim links back to a verifiable Solana transaction signature.
-- **Local-First Storage:** Investigations, normalized transfers (`BigInt` base units), raw provider responses, and generated reports persist locally to `./data/flowproof.db`, `./data/raw/`, and `./data/reports/`.
+- **Local-First Storage:** Investigations, normalized transfers (`BigInt` base units), raw provider responses, and generated reports persist locally to `./data/soltrail.db`, `./data/raw/`, and `./data/reports/`.
 - **Bring Your Own API Keys:** Configure your Helius API key, custom Solana RPC URL, and optional OpenAI-compatible LLM key in `/settings`. Keys stay on your machine and are never exposed in browser-to-RPC calls.
 - **No Wallet Connection Required:** Never asks for a private key, seed phrase, or wallet connect just to investigate public on-chain data.
 - **Honest Limitations:** Partial retrievals, rate limits, failed transactions, and unverified decimals are explicitly disclosed.
@@ -24,7 +24,7 @@ FlowProof is an open-source, **local-first** Solana wallet investigation and tra
 4. **Transaction Timeline (`/timeline`)** — Chronological SOL & SPL transfer ledger with exact base-unit preservation and one-click Solana RPC verification.
 5. **Wallet Profiles (`/wallets/[address]`)** — Live RPC SOL & SPL token balances, activity-over-time charts, day-of-week & hour-of-day (UTC) histograms, and connected counterparties.
 6. **Evidence Library (`/evidence`)** — Searchable local archive of transactions, investigator annotations, wallet references, and graph snapshots.
-7. **Report Studio (`/reports/[id]`) & Verification (`/verify/[code]`)** — 3-pane investigative memorandum builder with toggleable sections, printable PDF/HTML export, unique report IDs, data cutoff timestamps, and revocable read-only verification views.
+7. **Report Studio (`/reports/[id]`) & Verification (`/verify/[code]`)** — 3-pane investigative memorandum builder with toggleable sections, printable PDF/HTML export, unique report IDs (`ST-YYYY-XXXXX`), data cutoff timestamps, and revocable read-only verification views.
 8. **Evidence-Grounded Analysis** — Optional AI / local deterministic engine structured into **Observed**, **Interpretation**, and **Limitations** with automatic signature citation validation.
 
 ---
@@ -42,8 +42,8 @@ FlowProof is an open-source, **local-first** Solana wallet investigation and tra
 ## Quick Start
 
 ```bash
-git clone https://github.com/collinstheegod376/flow-proof-sol.git
-cd flow-proof-sol
+git clone https://github.com/itachidotsol/SolTrail.git
+cd SolTrail
 npm install
 npm run dev
 ```
