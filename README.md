@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> ### **OFFICIAL CA**
+>
+> **`9sXEq5jNYj1Ezg2Ukbx5zcEVfzGd43qsQUwjofsRpump`**
+
 # SolTrail
 
 **Trailing Solana. Mapping every hop. Proving every claim.**
